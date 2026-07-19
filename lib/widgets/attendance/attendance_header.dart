@@ -51,8 +51,8 @@ class AttendanceHeader extends StatelessWidget {
 
           Container(
             padding: const EdgeInsets.symmetric(
-              horizontal: 18,
-              vertical: 12,
+              horizontal: 15,
+              vertical: 10,
             ),
             decoration: BoxDecoration(
               color: colorScheme.primaryContainer,
@@ -71,6 +71,7 @@ class AttendanceHeader extends StatelessWidget {
                   style: theme.textTheme.titleLarge?.copyWith(
                     color: colorScheme.primary,
                     fontWeight: FontWeight.bold,
+                    fontSize: 17,
                   ),
                 ),
               ],

@@ -10,7 +10,6 @@ class ApiClient {
     dio = Dio(
       BaseOptions(
         baseUrl: EndPoints.baseUrl,
-        responseType: ResponseType.plain,
         connectTimeout: const Duration(seconds: 30),
         receiveTimeout: const Duration(seconds: 30),
         sendTimeout: const Duration(seconds: 30),
@@ -72,4 +71,6 @@ class ApiClient {
       ),
     );
   }
+
+
 }

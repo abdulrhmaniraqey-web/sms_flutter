@@ -107,21 +107,21 @@ class AttendanceService {
   // Daily
   // ==========================================================
 
-  Future<AttendanceDaily> getDailyAttendance({
-    required String date,
-  }) async {
-
-    final response = await _get(
-      EndPoints.attendanceDaily,
-      queryParameters: {
-        "date": date,
-      },
-    );
-
-    final data = _parseResponse(response.data);
-
-    return AttendanceDaily.fromJson(data);
-  }
+  // Future<AttendanceDaily> getDailyAttendance({
+  //   required String date,
+  // }) async {
+  //
+  //   final response = await _get(
+  //     EndPoints.attendanceDaily,
+  //     queryParameters: {
+  //       "date": date,
+  //     },
+  //   );
+  //
+  //   final data = _parseResponse(response.data);
+  //
+  //   return AttendanceDaily.fromJson(data);
+  // }
 
 
 

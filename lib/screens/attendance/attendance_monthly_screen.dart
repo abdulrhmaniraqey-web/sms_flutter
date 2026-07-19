@@ -7,6 +7,8 @@ import 'package:attend_flutter/widgets/attendance/monthly_summary_card.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../main_screen.dart';
+
 class AttendanceMonthlyScreen extends StatefulWidget {
   const AttendanceMonthlyScreen({super.key});
 
@@ -67,6 +69,14 @@ class _AttendanceMonthlyScreenState
       appBar: AppBar(
         title: const Text("Monthly Attendance"),
         centerTitle: true,
+          leading: IconButton(onPressed: (){
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const MainScreen(),
+              ),
+            );
+          }, icon:Icon(Icons.arrow_back_ios),color: Colors.black,)
       ),
       body: RefreshIndicator(
         onRefresh: provider.refresh,

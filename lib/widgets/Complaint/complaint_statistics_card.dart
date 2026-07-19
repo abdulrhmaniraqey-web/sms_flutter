@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 
-class DailySummaryCard extends StatelessWidget {
+class ComplaintStatisticsCard extends StatelessWidget {
   final String title;
-  final int value;
+  final String value;
   final IconData icon;
   final Color color;
 
-  const DailySummaryCard({
+  const ComplaintStatisticsCard({
     super.key,
     required this.title,
     required this.value,
@@ -19,44 +19,46 @@ class DailySummaryCard extends StatelessWidget {
     final theme = Theme.of(context);
 
     return Card(
+      elevation: 2,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(18),
+      ),
       child: Padding(
-        padding: const EdgeInsets.symmetric(
-          horizontal: 12,
-          vertical: 10,
-        ),
+        padding: const EdgeInsets.all(18),
         child: Row(
           children: [
             CircleAvatar(
-              radius: 20,
-              backgroundColor: color.withOpacity(.15),
+              radius: 24,
+              backgroundColor: color.withOpacity(.12),
               child: Icon(
                 icon,
                 color: color,
-                size: 20,
+                size: 24,
               ),
             ),
 
-            const SizedBox(width: 10),
+            const SizedBox(width: 14),
 
             Expanded(
               child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
                     title,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: theme.textTheme.bodyMedium?.copyWith(
-                      fontWeight: FontWeight.w600,
+                      color: Colors.grey.shade600,
                     ),
                   ),
 
-                  const SizedBox(height: 2),
+                  const SizedBox(height: 6),
 
                   Text(
-                    value.toString(),
+                    value,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: theme.textTheme.titleLarge?.copyWith(
                       fontWeight: FontWeight.bold,
                       color: color,

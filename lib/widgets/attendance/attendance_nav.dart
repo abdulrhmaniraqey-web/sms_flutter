@@ -1,4 +1,3 @@
-import 'package:attend_flutter/screens/attendance/attendance_daily_screen.dart';
 import 'package:attend_flutter/screens/attendance/attendance_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -34,12 +33,7 @@ class AttendanceNav extends StatelessWidget {
             index: 0,
             page: const AttendanceScreen(),
           ),
-          _item(
-            context,
-            title: "Daily",
-            index: 1,
-            page: const AttendanceDailyScreen(),
-          ),
+
            _item(
            context,
              title: "Monthly",
@@ -76,7 +70,7 @@ class AttendanceNav extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 14),
           decoration: BoxDecoration(
             color: selected
-                ? const Color(0xff05172F)
+                ? const Color(0xff620000)
                 : Colors.transparent,
             borderRadius: BorderRadius.circular(14),
           ),
@@ -84,7 +78,7 @@ class AttendanceNav extends StatelessWidget {
             child: Text(
               title,
               style: TextStyle(
-                color: selected ? Colors.white : const Color(0xff05172F),
+                color: selected ? Colors.white : const Color(0xff620000),
                 fontWeight: FontWeight.w600,
               ),
             ),
